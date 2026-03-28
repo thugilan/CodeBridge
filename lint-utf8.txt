@@ -1,0 +1,82 @@
+﻿
+> codebridge-temp@0.0.0 lint
+> eslint .
+
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\App.jsx
+  19:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  17 |   useEffect(() => {
+  18 |     if (!isLanguagePicked) {
+> 19 |       setShowPicker(true);
+     |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  20 |     }
+  21 |   }, [isLanguagePicked]);
+  22 |  react-hooks/set-state-in-effect
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\Hero.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\LanguagePicker.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\Nav.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\TabNav.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\compete\CompeteTab.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\learn\LearnTab.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\learn\LessonSidebar.jsx
+  3:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\learn\QuizBlock.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                    no-unused-vars
+  14:11  error  'progressPercent' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  87:35  error  'isCorrectOpt' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\learn\SyntaxMap.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  22:60  error  Unnecessary escape character: \{                                               no-useless-escape
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\try\ArrowOverlay.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  no-unused-vars
+  19:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  17 |     useEffect(() => {
+  18 |         if (!mappings || mappings.length === 0) {
+> 19 |             setArrows([]);
+     |             ^^^^^^^^^ Avoid calling setState() directly within an effect
+  20 |             return;
+  21 |         }
+  22 |  react-hooks/set-state-in-effect
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\try\ExplainDrawer.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\try\SplitEditor.jsx
+  1:10  error  'useState' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u    no-unused-vars
+
+C:\Users\Thugilan\Desktop\Project\CodeBridge\src\components\try\TryTab.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 19 problems (19 errors, 0 warnings)
+
